@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+.venv/
+venv/
+env/
+*.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Results (generate on each run; some files kept for demo)
+results/*.png
+results/*.html
+
+# But keep the trade log CSV and the directory itself
+!results/trade_log.csv
+!results/.gitkeep
+
+# Streamlit
+.streamlit/
