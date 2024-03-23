@@ -1,5 +1,20 @@
 # Architecture & Design
 
+## Table of Contents
+
+1. [System Overview](#system-overview)
+2. [Layer 1: Data Ingestion](#layer-1-data-ingestion-data)
+3. [Layer 2: Statistical Models](#layer-2-statistical-models-stats_models)
+4. [Layer 3: Strategy](#layer-3-strategy-strategy)
+5. [Layer 4: Backtest](#layer-4-backtest-backtest)
+6. [Layer 5: Validation](#layer-5-validation-stats_validationpy)
+7. [Layer 6: Visualisation](#layer-6-visualisation-visualization)
+8. [Layer 7: Dashboard](#layer-7-dashboard-dashboard)
+9. [Data Flow](#data-flow-single-run)
+10. [Key Design Principles](#key-design-principles)
+
+---
+
 ## System Overview
 
 QuantSpectre is a multi-layered statistical trading system. The architecture follows a **pipeline pattern**: each stage transforms data and feeds forward into the next, with statistical validation applied at every step.

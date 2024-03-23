@@ -2,6 +2,26 @@
 
 This document presents the theoretical backbone of QuantSpectre. Each section derives the key formulas used in the code, from first principles.
 
+## Table of Contents
+
+1. [Cointegration](#1-cointegration-engle--granger-1987-johansen-1988)
+   - [Definition](#11-definition)
+   - [Johansen's VECM Framework](#12-johansens-vecm-framework)
+   - [KPSS Test](#13-kwiatkowski-phillips-schmidt-shin-kpss-test)
+2. [Ornstein-Uhlenbeck Process](#2-ornstein-uhlenbeck-process)
+   - [SDE Definition](#21-sde-definition)
+   - [Exact Discrete-Time Transition](#22-exact-discrete-time-transition)
+   - [Maximum Likelihood Estimation](#23-maximum-likelihood-estimation)
+   - [Half-Life of Mean Reversion](#24-half-life-of-mean-reversion)
+   - [Stationary Distribution](#25-stationary-distribution)
+3. [Kalman Filter for Dynamic Hedge Ratio](#3-kalman-filter-for-dynamic-hedge-ratio)
+4. [GARCH(1,1) Volatility Model](#4-garch11-volatility-model)
+5. [Return Distribution & Risk Metrics](#5-return-distribution--risk-metrics)
+6. [Bootstrap Inference for Sharpe Ratio](#6-bootstrap-inference-for-sharpe-ratio)
+7. [Diagnostic Tests](#7-diagnostic-tests)
+8. [Extreme Value Theory & Additional Metrics](#8-extreme-value-theory-peaks-over-threshold)
+9. [References](#references)
+
 ---
 
 ## 1. Cointegration (Engle & Granger, 1987; Johansen, 1988)
