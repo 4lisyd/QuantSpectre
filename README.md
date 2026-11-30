@@ -18,7 +18,7 @@
 
 ## Table of Contents
 
-1. [Connection to the MSc Statistics Programme](#connection-to-the-msc-statistics-programme)
+1. [Connection](#connection)
 2. [Mathematical & Statistical Foundations](#mathematical--statistical-foundations)
 3. [Project Structure](#project-structure)
 4. [Installation & Setup](#installation--setup)
@@ -34,7 +34,7 @@
 
 ---
 
-## Connection to the MSc Statistics Programme
+## Connection
 
 | Programme Component | Statistical Work in QuantSpectre | Code Reference |
 |---|---|---|
